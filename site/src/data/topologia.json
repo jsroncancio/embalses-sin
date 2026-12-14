@@ -504,7 +504,8 @@
   "tipo": "serie",
   "notas": [
    "Las centrales Esmeralda y San Francisco de Caldas son filo de agua; no confundir con el embalse Esmeralda de Chivor.",
-   "Ituango no tiene NEP ni NPV declarados en PARATEC."
+   "Ituango no tiene NEP ni NPV declarados en PARATEC.",
+   "La topología de Ituango (24-feb-2025) ubica a Salvajina aguas arriba de Ituango sobre el río Cauca."
   ],
   "nodos": [
    {
@@ -527,7 +528,7 @@
    },
    {
     "id": "rio_cauca",
-    "nombre": "Río Cauca (~800 km)",
+    "nombre": "Río Cauca",
     "tipo": "rio",
     "capa": 2,
     "fila": 0

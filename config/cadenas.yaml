@@ -141,11 +141,11 @@ cadenas:
     tipo: serie
     region: Cauca, Valle, Caldas y Antioquia
     rios: [Cauca]
-    diagrama: Salvajina.pdf, SanFrancisco.pdf
+    diagrama: Ituango.pdf (topología 24-feb-2025), Salvajina.pdf, SanFrancisco.pdf
     nodos:
       - {id: salvajina_emb, tipo: embalse, nombre: Salvajina, paratec: SALVAJINA, xm: SALVAJINA}
       - {id: salvajina, tipo: planta, nombre: Salvajina, xm_recursos: [SLVJ]}
-      - {id: rio_cauca, tipo: rio, nombre: Río Cauca (~800 km)}
+      - {id: rio_cauca, tipo: rio, nombre: Río Cauca}
       - {id: esmeralda_sf, tipo: planta, nombre: Esmeralda y San Francisco (Caldas), filo_de_agua: true, xm_recursos: [ESMR, SNFR]}
       - {id: ituango_emb, tipo: embalse, nombre: Ituango, paratec: ITUANGO, xm: ITUANGO}
       - {id: ituango, tipo: planta, nombre: Ituango, xm_recursos: [PES1]}
@@ -158,6 +158,7 @@ cadenas:
     notas:
       - Las centrales Esmeralda y San Francisco de Caldas son filo de agua; no confundir con el embalse Esmeralda de Chivor.
       - Ituango no tiene NEP ni NPV declarados en PARATEC.
+      - La topología de Ituango (24-feb-2025) ubica a Salvajina aguas arriba de Ituango sobre el río Cauca.
 
   - id: guavio
     nombre: Embalse Guavio

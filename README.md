@@ -1,5 +1,7 @@
 # Embalses del SIN: cadenas hidráulicas, capacidad y operación
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=colombia-reservoirs)
+
 Análisis reproducible de los embalses del Sistema Interconectado Nacional (SIN) de Colombia como **batería hidroeléctrica**: cómo se conectan en cadenas, cuánta energía pueden almacenar y cuánta de ella es flexible mes a mes para respaldar la generación solar y eólica.
 
 **Sitio:** https://jsroncancio.github.io/embalses-sin/ (se publica con GitHub Pages en cada cambio a `main`).
